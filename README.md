@@ -114,7 +114,7 @@ DATABASE_URL=postgresql://user:password@localhost:5432/quickai
 # Clerk Authentication Keys (Optional in Dev Mode, Required in Production)
 CLERK_SECRET_KEY=your_clerk_secret_key
 
-# Cloudinary Credentials (For Image uploads & Background Removal)
+# Cloudinary Image Upload Service (For Image uploads & Background Removal)
 CLOUDINARY_CLOUD_NAME=your_cloud_name
 CLOUDINARY_API_KEY=your_api_key
 CLOUDINARY_API_SECRET=your_api_secret
