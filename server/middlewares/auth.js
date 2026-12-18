@@ -1,4 +1,4 @@
-// Middleware to check userId and hasPremiumPlan
+// Middleware to check userId and hasPremiumPla
 
 import { clerkClient } from "@clerk/express";
 
